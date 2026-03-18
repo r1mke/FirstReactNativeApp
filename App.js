@@ -3,16 +3,35 @@ import { NavigationContainer } from '@react-navigation/native';
 import { createStackNavigator } from '@react-navigation/stack';
 import ProfileScreen from './screens/ProfileScreen';
 import ButtonScreen from './screens/ButtonScreen';
+import MenuScreen from './screens/MenuScreen';
+import { MainScreen } from './screens/MainScreen';
 
 const Stack = createStackNavigator();
 
 export default function App() {
   return (
     <NavigationContainer>
-      <Stack.Navigator>
+      <Stack.Navigator 
+        initialRouteName='MenuScreen'
+        screenOptions={
+          {headerShown: false}
+        }
+      >
         <Stack.Screen 
+          name="MenuScreen" 
+          component={MenuScreen}
+        />
+         <Stack.Screen 
+          name="ProfileScreen" 
+          component={ProfileScreen}
+        />
+         <Stack.Screen 
           name="ButtonScreen" 
           component={ButtonScreen}
+        />
+         <Stack.Screen 
+          name="MainScreen" 
+          component={MainScreen}
         />
       </Stack.Navigator>
       <StatusBar style="auto" />

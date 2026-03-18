@@ -1,5 +1,5 @@
 import React from "react";
-import { StyleSheet, Text, View, FlatList } from "react-native";
+import { StyleSheet, Text, View, FlatList, Button } from "react-native";
 
 const myInfo = {
   name: "Kerim Begić",
@@ -11,7 +11,7 @@ const myInfo = {
   about: "I am a student at ICT College in Kakanj. I am learning React Native.",
 };
 
-export default function ProfileScreen() {
+export default function ProfileScreen(props) {
   const showGender = myInfo.gender === "male" ? "Muško" : "Žensko";
 
   return (
@@ -48,6 +48,11 @@ export default function ProfileScreen() {
         <Text style={styles.sectionText}>{myInfo.about}</Text>
       </View>
 
+      <Button
+        title="Go to Menu Screen"
+        color="red"
+        onPress={() => props.navigation.goBack("MenuScreen") }
+      ></Button>
     </View>
   );
 }
