@@ -5,6 +5,8 @@ import ProfileScreen from './screens/ProfileScreen';
 import ButtonScreen from './screens/ButtonScreen';
 import MenuScreen from './screens/MenuScreen';
 import { MainScreen } from './screens/MainScreen';
+import StudentsScreen from './screens/StudentsScreen';
+
 
 const Stack = createStackNavigator();
 
@@ -32,6 +34,10 @@ export default function App() {
          <Stack.Screen 
           name="MainScreen" 
           component={MainScreen}
+        />
+         <Stack.Screen 
+          name="StudentsScreen" 
+          component={StudentsScreen}
         />
       </Stack.Navigator>
       <StatusBar style="auto" />
