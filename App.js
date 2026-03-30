@@ -6,7 +6,8 @@ import ButtonScreen from './screens/ButtonScreen';
 import MenuScreen from './screens/MenuScreen';
 import { MainScreen } from './screens/MainScreen';
 import StudentsScreen from './screens/StudentsScreen';
-
+import StudentScreen from './screens/StudentScreen';
+import FlexBox from './screens/FlexBox';
 
 const Stack = createStackNavigator();
 
@@ -14,7 +15,7 @@ export default function App() {
   return (
     <NavigationContainer>
       <Stack.Navigator 
-        initialRouteName='MenuScreen'
+        initialRouteName='FlexBox'
         screenOptions={
           {headerShown: false}
         }
@@ -38,6 +39,14 @@ export default function App() {
          <Stack.Screen 
           name="StudentsScreen" 
           component={StudentsScreen}
+        />
+         <Stack.Screen 
+          name="StudentScreen" 
+          component={StudentScreen}
+        />
+         <Stack.Screen 
+          name="FlexBox" 
+          component={FlexBox}
         />
       </Stack.Navigator>
       <StatusBar style="auto" />
