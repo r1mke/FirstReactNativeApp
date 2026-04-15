@@ -9,6 +9,7 @@ import StudentsScreen from './screens/StudentsScreen';
 import StudentScreen from './screens/StudentScreen';
 import FlexBox from './screens/FlexBox';
 import MovieScreen from './screens/MovieScreen';
+import RandomUserScreen from './screens/RandomUserScreen';
 
 const Stack = createStackNavigator();
 
@@ -16,7 +17,7 @@ export default function App() {
   return (
     <NavigationContainer>
       <Stack.Navigator 
-        initialRouteName='MovieScreen'
+        initialRouteName='RandomUserScreen'
         screenOptions={
           {headerShown: false}
         }
@@ -52,6 +53,10 @@ export default function App() {
          <Stack.Screen 
           name="MovieScreen" 
           component={MovieScreen}
+        />
+         <Stack.Screen 
+          name="RandomUserScreen" 
+          component={RandomUserScreen}
         />
 
       </Stack.Navigator>

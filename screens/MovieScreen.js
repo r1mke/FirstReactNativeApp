@@ -4,35 +4,27 @@ import { useState } from "react";
 
 export default function MovieScreen() {
 
-    const [movieName, setMovieName] = useState("Inception")
-    const [movieArray, setMovieArray] = useState([])
+    const [randomUser, setRandomUser] = useState([])
 
-    function changeMovieName() {
-        setMovieName("Avatar 3");
-    }
 
 
     async function getMoviesFromApi() {
-        const response = await fetch("https://www.omdbapi.com/?s=Batman&apikey=thewdb");
+        const response = await fetch("https://randomuser.me/api/");
         const data = await response.json();
-        setMovieArray(data.Search);
-        console.log(movieArray);
+        setRandomUser(data.results);
     }
 
     return (
         <View>
-            <Text>Movie Screen</Text>
-            <Text>My favorite movie is {movieName}</Text>
-            <Button title="Change Movie Name" onPress={changeMovieName} />
+            <Text>First Name is {randomUser[0]?.name?.first} {randomUser[0]?.name?.last}</Text>
             <Button title="Get Movies from API" onPress={getMoviesFromApi} />
-            <FlatList
-                data={movieArray}
-                renderItem={({ item }) => (
-                    <View>
-                        <Text>{item.Title}</Text>
-                    </View>
-                )}
+            <Image
+                source={{
+                    uri: randomUser[0]?.picture?.large,
+                }} 
+                style={{ width: 200, height: 200 }}
             />
+
         </View>
     );
 }
