@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Francuska",
+    "flag": "https://flagcdn.com/256x192/fr.png",
+    "description": "Europska država poznata po Eiffelovoj kuli, vinu i kulinarskoj tradiciji. Glavni grad je Pariz.",
+    "capital": "Pariz",
+    "population": "67 milijuna"
+  },
+  {
+    "id": 2,
+    "name": "Japan",
+    "flag": "https://flagcdn.com/256x192/jp.png",
+    "description": "Ostrva u Aziji poznata po tehnologiji, anime-u i tradicionalnoj kulturi. Glavni grad je Tokio.",
+    "capital": "Tokio",
+    "population": "125 milijuna"
+  },
+  {
+    "id": 3,
+    "name": "Brazil",
+    "flag": "https://flagcdn.com/256x192/br.png",
+    "description": "Največa država u Južnoj Americi, poznata po Amazonskoj šumi, Karnevalu i fudbalu.",
+    "capital": "Brazilija",
+    "population": "215 milijuna"
+  },
+  {
+    "id": 4,
+    "name": "Italija",
+    "flag": "https://flagcdn.com/256x192/it.png",
+    "description": "Sredozemna država sa bogatom istorijom, Rimljanskom imperijom i Vatikanom. Glavni grad je Rim.",
+    "capital": "Rim",
+    "population": "58 milijuna"
+  },
+  {
+    "id": 5,
+    "name": "Nemačka",
+    "flag": "https://flagcdn.com/256x192/de.png",
+    "description": "Centralna Evropa poznata po inženjerskm rešenjima, muzici i pivu. Glavni grad je Beograd.",
+    "capital": "Berlin",
+    "population": "83 milijuna"
+  },
+  {
+    "id": 6,
+    "name": "Australija",
+    "flag": "https://flagcdn.com/256x192/au.png",
+    "description": "Najveći ostrvski kontinent sa jedinstvenom faun i flor. Poznata po Kanjonu Grand i plažama.",
+    "capital": "Canberra",
+    "population": "26 milijuna"
+  },
+  {
+    "id": 7,
+    "name": "Španija",
+    "flag": "https://flagcdn.com/256x192/es.png",
+    "description": "Jugo-západna Evropa sa pobedom i plesanjem flamenga. Poznata po arehitekturi Gaudija.",
+    "capital": "Madrid",
+    "population": "48 milijuna"
+  },
+  {
+    "id": 8,
+    "name": "Kanada",
+    "flag": "https://flagcdn.com/256x192/ca.png",
+    "description": "Severna Amerika poznata po Nijagarskim vodopadima, planinskim pejzažima i sportovima na snegu.",
+    "capital": "Otava",
+    "population": "40 milijuna"
+  }
+]

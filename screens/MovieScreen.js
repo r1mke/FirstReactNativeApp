@@ -6,8 +6,6 @@ export default function MovieScreen() {
 
     const [randomUser, setRandomUser] = useState([])
 
-
-
     async function getMoviesFromApi() {
         const response = await fetch("https://randomuser.me/api/");
         const data = await response.json();
@@ -24,7 +22,6 @@ export default function MovieScreen() {
                 }} 
                 style={{ width: 200, height: 200 }}
             />
-
         </View>
     );
 }

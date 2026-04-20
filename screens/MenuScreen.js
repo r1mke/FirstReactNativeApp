@@ -19,8 +19,6 @@ export default function MenuScreen(props){
         >
           <Text style={styles.profileButtonText}>Go to Students Screen</Text>
         </TouchableOpacity>
-
-
       </View>
     );
 }
